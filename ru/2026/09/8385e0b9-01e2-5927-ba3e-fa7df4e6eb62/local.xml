@@ -4,4 +4,10 @@
   </logger>
   <listen_host>::1</listen_host>
   <listen_host>127.0.0.1</listen_host>
+  <asynchronous_metric_log remove="remove"/>
+  <metric_log remove="remove"/>
+  <part_log remove="remove"/>
+  <query_log remove="remove"/>
+  <text_log remove="remove"/>
+  <trace_log remove="remove"/>
 </clickhouse>
